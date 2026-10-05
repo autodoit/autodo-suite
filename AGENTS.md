@@ -30,8 +30,7 @@
 - 本项目已接入 autodo mailbox/relay 治理体系。
 - AI 行为指引见 `docs/mailbox/relay/.ai-instructions.md`；操作详见用户级 Skill `m_多项目联动治理mailbox-relay_v1`。
 
-## 工作区地图（移动端速查）
-- 工程笔记：`Engs_notebook/Projects/自动运作系统` → `tasks/`（任务）、`notes/`（设计）、`archive/`（归档）
-- 理论笔记：`ES_notebook/Projects/通用任务事务运作流程管理` → 同上
-- 子项目笔记本通常含 `tasks/`、`notes/`、`archive/`；对话中说「查看任务/打开笔记」即按此定位。
-- 完整多根清单与各项目子目录：见同目录 `WORKSPACE_GUIDE.md`。
+## 项目结构（速查，详情见 WORKSPACE_GUIDE.md）
+
+- 💻 本项目 · autodo-suite → `./`
+

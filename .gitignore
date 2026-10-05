@@ -1798,3 +1798,10 @@ docs/mailbox/relay/archive/
 
 # mailbox/relay — 治理信箱已迁出仓库（2026-10-05）
 docs/mailbox/relay/
+
+# 联合体治理：机器生成的导航附件，仅含本机绝对路径，不入库（2026-10-05）
+WORKSPACE_GUIDE.md
+
+# 联合体治理：本机 IDE 设置，不入库（2026-10-05）
+.qoder/settings.local.json
+WORKSPACE_GUIDE.md.preshell-*
