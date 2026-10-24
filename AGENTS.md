@@ -3,6 +3,24 @@
 > 本文件是本项目 AI 指令的**唯一正文源**。`CLAUDE.md`、`.github/copilot-instructions.md` 为薄转发壳，不复制正文。
 > 详细多根工作区导航见同目录 `WORKSPACE_GUIDE.md`。
 
+## 身份与写边界（本文件适用范围）
+
+- **本文件适用根**：`/Users/ethan/CoreFiles/ProjectsFile/autodo-suite`（绝对路径，唯一）。多根工作区里其他根的指令文件不适用于本根。
+- **根清单真源**：`autodo-suite.code-workspace`（VSCode 为真源）；工作区增删根后须同步本节，勿凭记忆改。
+- **本根可写**：本仓库根目录内的全部内容（源码、`docs/`、配置）；以及下列对应笔记区。
+- **对应笔记区（可写）**：
+  - 笔记：Engs：自动运作系统 → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/Engs_notebook/Projects/自动运作系统`
+  - 笔记：ES：通用任务事务运作流程管理 → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/ES_notebook/Projects/通用任务事务运作流程管理`
+  - 笔记：Engs：主界面UI → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/Engs_notebook/Projects/主界面UI`
+- **只读依赖（挂载但不可写）**：
+  - autodo-engine → `/Users/ethan/CoreFiles/ProjectsFile/autodo-engine`
+  - autodo-kit → `/Users/ethan/CoreFiles/ProjectsFile/autodo-kit`
+  - autodo-app → `/Users/ethan/CoreFiles/ProjectsFile/autodo-app`
+  - 用户级 Copilot 之 Agents → `/Users/ethan/.copilot/agents`
+  - 用户级 Copilot 之 Skills → `/Users/ethan/.copilot/skills`
+- **禁止写入**：任何未在本节列出的兄弟根；禁止按文档正文出现频次推断归属。
+- **归属判据**：笔记项目的工程仓库以其 `_docs-mirror/<仓库名>/` 目录名为准，远程一律取 `git config --get remote.origin.url`（UHW 唯一总设计 §9.16）。
+
 ## 工作区角色
 - `autodo-suite` 是多仓聚合工作区（AOS），只承接聚合配置、开发说明与跨仓入口，**不放业务运行时代码**。
 - 实现具体能力先定位子仓：引擎/运行时 → `autodo-engine`；事务/工具 → `autodo-kit`；内容库/安装器 → `autodo-lib`；前端/集成界面 → `autodo-app`。
