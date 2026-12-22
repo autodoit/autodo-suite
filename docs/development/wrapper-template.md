@@ -11,7 +11,7 @@
 | 业务型，已匹配 AOK affair | ✅ 是 | 需要 wrapper 调用统一 runner |
 | 业务型，未匹配 AOK affair | ⚠️ 视情况 | 先匹配 affair，再补 wrapper |
 | 通用工具型（第三方） | ❌ 否 | scripts 可保留自有实现 |
-| 管理/运维型 | ⚠️ 视情况 | AOB 系列已有 wrapper |
+| 管理/运维型 | ⚠️ 视情况 | 按事务实际需要补 wrapper |
 | 纯说明型 | ❌ 否 | 无需脚本 |
 
 ## Wrapper 职责
