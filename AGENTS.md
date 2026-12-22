@@ -12,7 +12,7 @@
   - 笔记：Engs：自动运作系统 → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/Engs_notebook/Projects/自动运作系统`
   - 笔记：ES：通用任务事务运作流程管理 → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/ES_notebook/Projects/通用任务事务运作流程管理`
   - 笔记：Engs：主界面UI → `/Users/ethan/Library/Mobile Documents/iCloud~md~obsidian/Documents/Engs_notebook/Projects/主界面UI`
-- **只读依赖（挂载但不可写）**：
+- **依赖（同联合体成员，可直接改；默认改不改见 UHW AGENTS.md §0 · 4.5）**：
   - autodo-engine → `/Users/ethan/CoreFiles/ProjectsFile/autodo-engine`
   - autodo-kit → `/Users/ethan/CoreFiles/ProjectsFile/autodo-kit`
   - autodo-app → `/Users/ethan/CoreFiles/ProjectsFile/autodo-app`
