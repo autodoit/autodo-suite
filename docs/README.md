@@ -29,4 +29,4 @@
    - `docs_only`：纯说明型，无需脚本
    - `third_party`：通用第三方工具，不纳入 AOK
    - `deprecated`：已废弃的旧版本
-4. **开发顺序**：先改内容库的 `libs/`（canonical 真源），再通过 AOB 发布到 `.copilot/`。
+4. **开发顺序**：先改内容库的 `libs/`（canonical 真源），再由 MLMS 的 AICM 发布到各引擎目录。

@@ -80,7 +80,6 @@ Agent 不承载脚本。Agent 负责：
 
 | Agent | 职责 | 状态 |
 |---|---|---|
-| `m_AOB用户级内容运作智能体_v1` | 编排 AOB 四大功能 | ✅ |
 | `m_Skill运维管理智能体_v1` | Skill 脚本运维管理 | ✅ |
 | `m_Obsidian运作智能体_v1` | Obsidian 笔记维护 | ✅ |
 | `m_LaTeX智能体_v1` | LaTeX 编译与维护 | ✅ |
