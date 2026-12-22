@@ -1805,3 +1805,4 @@ WORKSPACE_GUIDE.md
 # 联合体治理：本机 IDE 设置，不入库（2026-10-05）
 .qoder/settings.local.json
 WORKSPACE_GUIDE.md.preshell-*
+WORKSPACE_GUIDE.local.md
